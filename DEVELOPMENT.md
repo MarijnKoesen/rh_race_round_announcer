@@ -50,6 +50,14 @@ To manual run only on the staged files, use the following command:
 uv run pre-commit run
 ```
 
+## RHFest validation
+
+RHFest v4 runs without Docker. The pre-commit hook uses an installed Python 3.15 interpreter. Run it from the repository root:
+
+```bash
+uvx --python 3.15 pre-commit run rhfest --all-files
+```
+
 ## License
 
 Distributed under the **MIT** License. See [`LICENSE`](LICENSE) for more information.
